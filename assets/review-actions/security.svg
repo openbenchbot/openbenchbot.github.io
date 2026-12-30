@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="24" viewBox="0 0 72 24" role="img" aria-label="Security">
+  <title>Security</title>
+  <rect x=".5" y=".5" width="71" height="23" rx="1.5" fill="#1F6FEB" stroke="#1F2328" stroke-opacity=".18"/>
+  <text x="36" y="12" dy=".35em" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#FFFFFF">Security</text>
+</svg>

@@ -1,0 +1,82 @@
+{
+  "figmaFile": "KMYKH0CTa6FW5Bx7IHFRPL",
+  "frame": "1:1105",
+  "badges": [
+    {
+      "file": "cursor-all.svg",
+      "nodeId": "1:1106",
+      "width": "118",
+      "height": "24"
+    },
+    {
+      "file": "cursor-single.svg",
+      "nodeId": "1:1110",
+      "width": "101",
+      "height": "24",
+      "label": "Fix in Cursor",
+      "adaptation": "Label uses the original all-variant outlines with all removed; transparent background retained."
+    },
+    {
+      "file": "claude-all.svg",
+      "nodeId": "1:1114",
+      "width": "121",
+      "height": "24"
+    },
+    {
+      "file": "claude-single.svg",
+      "nodeId": "1:1121",
+      "width": "105",
+      "height": "24",
+      "label": "Fix in Claude",
+      "adaptation": "Label uses the original all-variant outlines with all removed; transparent background retained."
+    },
+    {
+      "file": "codex-all.svg",
+      "nodeId": "1:1128",
+      "width": "118",
+      "height": "24"
+    },
+    {
+      "file": "codex-single.svg",
+      "nodeId": "1:1134",
+      "width": "102",
+      "height": "24",
+      "label": "Fix in Codex",
+      "adaptation": "Label uses the original all-variant outlines with all removed; transparent background retained."
+    },
+    {
+      "file": "conductor-all.svg",
+      "nodeId": "1:1140",
+      "width": "140",
+      "height": "24"
+    },
+    {
+      "file": "conductor-single.svg",
+      "nodeId": "1:1243",
+      "width": "124",
+      "height": "24",
+      "label": "Fix in Conductor",
+      "adaptation": "Label uses the original all-variant outlines with all removed; transparent background retained."
+    },
+    {
+      "file": "conductor-alternate.svg",
+      "nodeId": "1:1346",
+      "width": "124",
+      "height": "24",
+      "label": "Fix in Conductor",
+      "adaptation": "Label uses the original all-variant outlines with all removed; transparent background retained."
+    },
+    {
+      "file": "openhack-all.svg",
+      "nodeId": "1:1454",
+      "width": "140",
+      "height": "24"
+    },
+    {
+      "file": "openhack-autofix.svg",
+      "nodeId": "1:1471",
+      "width": "162",
+      "height": "24"
+    }
+  ]
+}
